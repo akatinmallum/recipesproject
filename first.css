@@ -1,0 +1,59 @@
+        .recipes :link {
+            color: blue;
+        }
+
+        .recipes:visited {
+            color: purple;
+        }
+
+        .recipes:hover {
+            color: red;
+        }
+
+        .recipes:active {
+            color: yellow;
+        }
+*{
+    text-decoration: none;
+}
+.navbar{
+    background-color: chocolate;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.navdiv{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    gap: 14px;
+}
+.first{
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+.logo{
+    font-size: 65px;
+    color: white;
+    font-weight: bold;
+}
+.nav{
+    list-style: none;
+    display: inline-block;
+}
+.top{
+    color: white;
+    font-size: 20px;
+    padding: 15px;
+}
+
+
+footer{
+    margin-top: 20px;color: var(--muted);font-size: 13px;text-align: center;
+}
+
+div .recipes{
+    display: flex;
+    justify-content: center;
+}
